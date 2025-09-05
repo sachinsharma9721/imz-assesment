@@ -1,0 +1,8 @@
+/* This injects Tailwind's base styles. */
+@tailwind base;
+
+/* This injects Tailwind's component classes. */
+@tailwind components;
+
+/* This injects Tailwind's utility classes. */
+@tailwind utilities;
